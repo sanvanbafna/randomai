@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#f5faf9">
+<title>Random™ AI Plans and Pricing | Random Computer Solutions</title>
+<meta name="description" content="Random™ AI plans: online access from any computer from ₹1,499 a month + GST, or the offline standalone package for ₹14,999 + GST one time, first year’s licence included.">
+<link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="canonical" href="https://randomai.in/random-ai/plans/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Random™ AI">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://randomai.in/random-ai/plans/">
+<meta property="og:title" content="Random™ AI Plans and Pricing | Random Computer Solutions">
+<meta property="og:description" content="Random™ AI plans: online access from any computer from ₹1,499 a month + GST, or the offline standalone package for ₹14,999 + GST one time, first year’s licence included.">
+<meta property="og:image" content="https://randomai.in/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Random™ AI: accounting, with intelligence built in. randomai.in">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Random™ AI Plans and Pricing | Random Computer Solutions">
+<meta name="twitter:description" content="Random™ AI plans: online access from any computer from ₹1,499 a month + GST, or the offline standalone package for ₹14,999 + GST one time, first year’s licence included.">
+<meta name="twitter:image" content="https://randomai.in/assets/img/share.jpg">
+<style>
+.plans-hero{text-align:center}.plans-hero .wrap{display:block}.plans-hero p.lead{margin:18px auto 0}
+.switch{display:inline-flex;gap:6px;padding:6px;border-radius:999px;background:var(--surface);border:1px solid var(--line);margin-top:30px;backdrop-filter:blur(12px)}
+.switch button{border:0;background:transparent;font:700 15px var(--body);color:var(--muted);padding:11px 20px;border-radius:999px;cursor:pointer}
+.switch button[aria-selected=true]{background:var(--accent);color:var(--accent-ink)}
+.switch button small{display:block;font-size:12px;font-weight:500;opacity:.85}
+.plan-panel{padding-top:24px}.plan-panel[hidden]{display:none}
+.panel-intro{text-align:center;max-width:44em;margin:0 auto 30px;color:var(--muted)}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.price-card{position:relative;display:flex;flex-direction:column;padding:28px 24px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(15,80,76,.08)}
+.price-card.best{border:2px solid var(--accent);box-shadow:0 24px 60px rgba(15,138,130,.20)}
+.ribbon{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:6px 14px;border-radius:999px}
+.price-card h3{font-size:22px}.price-card .sub{font-size:14px;color:var(--muted);margin-top:4px}
+.price{display:flex;align-items:baseline;gap:6px;margin-top:20px;font-family:var(--display)}
+.price b{font-size:46px;font-weight:800;letter-spacing:-.02em}.price span{color:var(--muted);font-weight:600}
+.was{font-size:14px;color:var(--muted);margin-top:2px}.was s{opacity:.8}
+.billed{font-size:15px;margin-top:10px}
+.save{display:inline-block;margin-top:12px;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:700;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
+.save.none{background:var(--bg2);color:var(--muted)}
+.ticks{list-style:none;margin:20px 0 24px;display:grid;gap:9px;font-size:15px}
+.ticks li{position:relative;padding-left:26px}
+.ticks li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.6L12 5.4' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.price-card .btn{margin-top:auto;justify-content:center}
+.offline-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;max-width:900px;margin:0 auto}
+.fee{padding:18px 0;border-bottom:1px solid var(--line)}.fee:last-of-type{border-bottom:0}
+.fee .label{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.offer{margin-top:16px;padding:14px 16px;border-radius:14px;background:color-mix(in srgb,var(--accent2) 14%,transparent);font-size:15px}.offer a{color:var(--accent);font-weight:700}
+.tbc{display:inline-block;margin-left:8px;vertical-align:middle;font:700 11px var(--body);letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:color-mix(in srgb,var(--accent2) 20%,transparent);color:#b4570c}
+.compare{width:100%;border-collapse:separate;border-spacing:0;margin-top:28px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface);font-size:15px}
+.compare th,.compare td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.compare tr:last-child td{border-bottom:0}
+.compare thead th{font-family:var(--display);font-size:17px;background:var(--bg2)}
+.compare td:first-child{color:var(--muted);font-weight:600;width:28%}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+@media (max-width:900px){.price-grid,.offline-grid,.faq{grid-template-columns:1fr}.price-card.best{order:-1}.compare td:first-child{width:auto}}
+@media (max-width:560px){.switch button{padding:9px 12px;font-size:14px}.compare th,.compare td{padding:12px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="../../"><img class="logo" src="../../assets/img/random-logo-tm.png" width="480" height="144" alt="Random AI"><span class="chip">AI</span></a>
+  <nav class="nav-links" aria-label="Main"><a href="../" aria-current="page">Accounting</a><a href="../../trading/">Trading App</a><a href="../../activation/">Activation</a><a href="../../about/">About</a><a href="#faq">Questions</a></nav>
+  <a class="btn btn-primary nav-cta" href="#plans">See plans</a>
+</div></header>
+<main>
+<section class="hero page-hero plans-hero"><div class="aurora" aria-hidden="true"></div><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span>Random<sup class="tm">&trade;</sup> AI &middot; Plans</span>
+  <h1 style="margin-top:16px">Pick how you want to run Random<sup class="tm">&trade;</sup> <span class="ai">AI</span>.</h1>
+  <p class="lead">The same accounting software in two ways: online from any computer, anywhere, or as an offline standalone package on your own computer.</p>
+  <div class="switch" role="tablist" aria-label="Version" id="plans">
+    <button type="button" role="tab" aria-selected="true" aria-controls="online" id="tab-online">Online access<small>Any computer, anywhere</small></button>
+    <button type="button" role="tab" aria-selected="false" aria-controls="offline" id="tab-offline">Offline standalone<small>&#8377;14,999 + GST, one time</small></button>
+  </div>
+</div></section>
+
+<section style="padding-top:20px"><div class="wrap">
+  <div class="plan-panel" id="online" role="tabpanel" aria-labelledby="tab-online">
+    <p class="panel-intro">Sign in from the office, from home or on the road. Your companies stay in sync and backed up, with nothing to install. Pay monthly, every six months or once a year, and save more the longer you pay for.</p>
+    <div class="price-grid">
+      <div class="price-card best">
+        <span class="ribbon">Best value &middot; Save 25%</span>
+        <h3>Yearly</h3><p class="sub">Pay once a year</p>
+        <div class="price"><b>&#8377;1,499</b><span>/ month + GST</span></div>
+        <p class="was"><s>&#8377;1,999</s> a month on the monthly plan</p>
+        <p class="billed">Billed &#8377;17,988 + GST once a year</p>
+        <span class="save">You save &#8377;6,000 a year</span>
+        <ul class="ticks"><li>Everything in monthly</li><li>Lowest monthly price</li><li>Priority support</li><li>One payment for the whole year</li></ul>
+        <button class="btn btn-primary soon" type="button" data-msg="Launching soon. Online plans open at launch.">Choose yearly <small>Soon</small></button>
+      </div>
+      <div class="price-card">
+        <span class="ribbon" style="background:var(--fg)">Save 15%</span>
+        <h3>Half-yearly</h3><p class="sub">Pay every six months</p>
+        <div class="price"><b>&#8377;1,699</b><span>/ month + GST</span></div>
+        <p class="was"><s>&#8377;1,999</s> a month on the monthly plan</p>
+        <p class="billed">Billed &#8377;10,194 + GST every six months</p>
+        <span class="save">You save &#8377;1,800 every six months</span>
+        <ul class="ticks"><li>Everything in monthly</li><li>&#8377;3,600 less a year than monthly</li><li>Automatic daily backup</li><li>Updates included</li></ul>
+        <button class="btn btn-ghost soon" type="button" data-msg="Launching soon. Online plans open at launch.">Choose half-yearly <small>Soon</small></button>
+      </div>
+      <div class="price-card">
+        <h3>Monthly</h3><p class="sub">Pay month by month</p>
+        <div class="price"><b>&#8377;1,999</b><span>/ month + GST</span></div>
+        <p class="was">&nbsp;</p>
+        <p class="billed">Billed &#8377;1,999 + GST every month</p>
+        <span class="save none">Cancel any time</span>
+        <ul class="ticks"><li>Use from any computer with a browser</li><li>All features of Random<sup class="tm">&trade;</sup> AI</li><li>Automatic daily backup</li><li>Updates included</li></ul>
+        <button class="btn btn-ghost soon" type="button" data-msg="Launching soon. Online plans open at launch.">Choose monthly <small>Soon</small></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="plan-panel" id="offline" role="tabpanel" aria-labelledby="tab-offline" hidden>
+    <p class="panel-intro">Install Random<sup class="tm">&trade;</sup> AI on your own Windows computer and keep your data on it. No internet needed for daily work. Pay once for the software, then a small licence fee each year.</p>
+    <div class="offline-grid">
+      <div class="price-card best">
+        <span class="ribbon">Offline standalone package</span>
+        <h3>Standalone</h3><p class="sub">Licensed per computer, runs on Windows</p>
+        <div class="fee"><p class="label">One-time payment</p><div class="price" style="margin-top:6px"><b>&#8377;14,999</b><span>+ GST</span></div><p class="was">First year&rsquo;s licence included</p></div>
+        <div class="fee"><p class="label">Yearly licence fee</p><div class="price" style="margin-top:6px"><b>&#8377;1,499</b><span>/ year + GST</span></div><p class="was">From the second year onwards</p></div>
+        <div class="offer"><b>Already using Random<sup class="tm">&trade;</sup> XP?</b> Existing customers get a special one-time discount. <a href="mailto:sanvanbafna@gmail.com?subject=Random%E2%84%A2%20AI%20discount%20for%20existing%20customer">Ask us for your price</a>.</div>
+        <button class="btn btn-primary soon" type="button" style="margin-top:14px">Buy standalone <small>Soon</small></button>
+      </div>
+      <div class="card" style="padding:28px 24px">
+        <h3>What you get</h3>
+        <ul class="ticks"><li>Full Random<sup class="tm">&trade;</sup> AI on your computer</li><li>Works without internet</li><li>Data stays on your computer, encrypted</li><li>Moves your Random<sup class="tm">&trade;</sup> XP companies across in one step</li><li>First year&rsquo;s licence included, then &#8377;1,499 + GST a year for updates and support</li><li>Activation code for each computer</li></ul>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section style="background:var(--bg2)"><div class="wrap">
+  <span class="eyebrow">Which one is for me?</span>
+  <h2 style="margin-top:12px">Online or offline, side by side.</h2>
+  <table class="compare">
+    <thead><tr><th></th><th>Online access</th><th>Offline standalone</th></tr></thead>
+    <tbody>
+      <tr><td>How you pay</td><td>Subscription: monthly, half-yearly or yearly</td><td>One-time payment plus a yearly licence fee</td></tr>
+      <tr><td>Where it runs</td><td>Any computer with a browser, anywhere</td><td>One Windows computer per licence</td></tr>
+      <tr><td>Internet</td><td>Needed</td><td>Not needed for daily work</td></tr>
+      <tr><td>Your data</td><td>Kept safe online and backed up every day</td><td>Kept on your computer, encrypted</td></tr>
+      <tr><td>Updates</td><td>Always the latest, nothing to install</td><td>Included while the yearly licence is active</td></tr>
+      <tr><td>Best for</td><td>Owners and accountants who work from more than one place</td><td>Shops and offices that work from one computer</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">Questions</span>
+  <h2 style="margin-top:12px">Before you choose.</h2>
+  <div class="faq">
+    <div class="card"><h3>Is it the same software in both?</h3><p>Yes. Cash book, GST bills, stock, ledgers and final accounts work the same online and offline.</p></div>
+    <div class="card"><h3>Can I switch later?</h3><p>Yes. Your companies can move between the online and offline versions.</p></div>
+    <div class="card"><h3>How do the savings work?</h3><p>The yearly plan is &#8377;1,499 a month instead of &#8377;1,999, so you save &#8377;6,000 a year. Half-yearly is &#8377;1,699 a month, a saving of &#8377;1,800 every six months.</p></div>
+    <div class="card"><h3>I already use Random<sup class="tm">&trade;</sup> XP.</h3><p>You get a special one-time discount on the offline package. Your companies, years, users and passwords move across to Random<sup class="tm">&trade;</sup> AI in one step. <a href="mailto:sanvanbafna@gmail.com?subject=Random%E2%84%A2%20AI%20discount%20for%20existing%20customer">Ask us for your price</a>.</p></div>
+  </div>
+  <p class="note">All prices are in Indian rupees. GST is added to every price.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><img class="logo-foot" src="../../assets/img/random-logo-tm.png" width="480" height="144" alt="Random" loading="lazy"><span>&copy; <span id="y">2026</span> Random Computer Solutions &middot; Makers of Random<sup class="tm">&trade;</sup> XP</span>
+<span><a href="../">Random<sup class="tm">&trade;</sup> AI</a><a href="../../trading/">Trading App</a><a href="../../activation/">Activation code</a><a href="../../about/">About</a><a href="mailto:sanvanbafna@gmail.com">Email us</a></span>
+<p class="tm-note">Random is a trademark of Random Computer Solutions, used for its applications Random<sup class="tm">&trade;</sup> AI, Random<sup class="tm">&trade;</sup> XP and the Random<sup class="tm">&trade;</sup> Trading App.</p></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){var tabs=document.querySelectorAll('.switch [role=tab]');
+function show(id){tabs.forEach(function(t){var on=t.getAttribute('aria-controls')===id;t.setAttribute('aria-selected',on);document.getElementById(t.getAttribute('aria-controls')).hidden=!on;});}
+tabs.forEach(function(t){t.addEventListener('click',function(){show(t.getAttribute('aria-controls'));history.replaceState(null,'','#'+t.getAttribute('aria-controls'));});});
+if(location.hash==='#offline')show('offline');})();
+</script>
+<script src="../../assets/site.js"></script>
+<script src="../../assets/count.js" defer></script>
+</body>
+</html>
